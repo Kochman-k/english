@@ -1,3 +1,1313 @@
 {
-  "lessons": []
+  "schemaVersion": 2,
+  "lessons": [
+    {
+      "id": 2,
+      "title": "Clothes & Personality",
+      "icon": "👕",
+      "categories": [
+        {
+          "id": "clothes",
+          "title": "Clothes",
+          "pl": "Ubrania",
+          "words": [
+            {
+              "id": "clothes-1",
+              "en": "cap",
+              "pl": "czapka z daszkiem",
+              "emoji": "🧢",
+              "difficulty": "easy",
+              "examples": [
+                {
+                  "en": "This is my cap.",
+                  "pl": "To moja czapka z daszkiem."
+                }
+              ]
+            },
+            {
+              "id": "clothes-2",
+              "en": "dress",
+              "pl": "sukienka",
+              "emoji": "👗",
+              "difficulty": "easy",
+              "examples": [
+                {
+                  "en": "I like this dress.",
+                  "pl": "Podoba mi się ta sukienka."
+                }
+              ]
+            },
+            {
+              "id": "clothes-3",
+              "en": "hoodie",
+              "pl": "bluza z kapturem",
+              "emoji": "",
+              "difficulty": "medium",
+              "examples": [
+                {
+                  "en": "My hoodie is warm.",
+                  "pl": "Moja bluza z kapturem jest ciepła."
+                }
+              ]
+            },
+            {
+              "id": "clothes-4",
+              "en": "jacket",
+              "pl": "kurtka, marynarka",
+              "emoji": "🧥",
+              "difficulty": "easy",
+              "examples": [
+                {
+                  "en": "This jacket is warm.",
+                  "pl": "Ta kurtka jest ciepła."
+                }
+              ]
+            },
+            {
+              "id": "clothes-5",
+              "en": "jeans",
+              "pl": "dżinsy",
+              "emoji": "👖",
+              "difficulty": "easy",
+              "examples": [
+                {
+                  "en": "These are my jeans.",
+                  "pl": "To moje dżinsy."
+                }
+              ]
+            },
+            {
+              "id": "clothes-6",
+              "en": "jumper",
+              "pl": "sweter",
+              "emoji": "",
+              "difficulty": "medium",
+              "examples": [
+                {
+                  "en": "Your jumper is blue.",
+                  "pl": "Twój sweter jest niebieski."
+                }
+              ]
+            },
+            {
+              "id": "clothes-7",
+              "en": "shirt",
+              "pl": "koszula",
+              "emoji": "👔",
+              "difficulty": "easy",
+              "examples": [
+                {
+                  "en": "This is his shirt.",
+                  "pl": "To jego koszula."
+                }
+              ]
+            },
+            {
+              "id": "clothes-8",
+              "en": "shoes",
+              "pl": "buty",
+              "emoji": "👞",
+              "difficulty": "easy",
+              "examples": [
+                {
+                  "en": "These are her shoes.",
+                  "pl": "To jej buty."
+                }
+              ]
+            },
+            {
+              "id": "clothes-9",
+              "en": "shorts",
+              "pl": "szorty, krótkie spodenki",
+              "emoji": "🩳",
+              "difficulty": "medium",
+              "examples": [
+                {
+                  "en": "My shorts are comfortable.",
+                  "pl": "Moje krótkie spodenki są wygodne."
+                }
+              ]
+            },
+            {
+              "id": "clothes-10",
+              "en": "skirt",
+              "pl": "spódnica",
+              "emoji": "",
+              "difficulty": "easy",
+              "examples": [
+                {
+                  "en": "This is her skirt.",
+                  "pl": "To jej spódnica."
+                }
+              ]
+            },
+            {
+              "id": "clothes-11",
+              "en": "socks",
+              "pl": "skarpetki",
+              "emoji": "🧦",
+              "difficulty": "easy",
+              "examples": [
+                {
+                  "en": "These are my socks.",
+                  "pl": "To moje skarpetki."
+                }
+              ]
+            },
+            {
+              "id": "clothes-12",
+              "en": "trainers",
+              "pl": "trampki",
+              "emoji": "👟",
+              "difficulty": "medium",
+              "examples": [
+                {
+                  "en": "My trainers are comfortable.",
+                  "pl": "Moje trampki są wygodne."
+                }
+              ]
+            },
+            {
+              "id": "clothes-13",
+              "en": "trousers",
+              "pl": "spodnie",
+              "emoji": "",
+              "difficulty": "medium",
+              "examples": [
+                {
+                  "en": "These are your trousers.",
+                  "pl": "To twoje spodnie."
+                }
+              ]
+            },
+            {
+              "id": "clothes-14",
+              "en": "T-shirt",
+              "pl": "koszulka",
+              "emoji": "👕",
+              "difficulty": "easy",
+              "examples": [
+                {
+                  "en": "His T-shirt is green.",
+                  "pl": "Jego koszulka jest zielona."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "adjectives",
+          "title": "Adjectives",
+          "pl": "Przymiotniki",
+          "words": [
+            {
+              "id": "adjectives-1",
+              "en": "comfortable",
+              "pl": "wygodny",
+              "emoji": "",
+              "difficulty": "hard",
+              "examples": [
+                {
+                  "en": "My shoes are comfortable.",
+                  "pl": "Moje buty są wygodne."
+                }
+              ]
+            },
+            {
+              "id": "adjectives-2",
+              "en": "smart",
+              "pl": "elegancki",
+              "emoji": "",
+              "difficulty": "medium",
+              "examples": [
+                {
+                  "en": "This shirt looks smart.",
+                  "pl": "Ta koszula wygląda elegancko."
+                }
+              ]
+            },
+            {
+              "id": "adjectives-3",
+              "en": "sporty",
+              "pl": "sportowy",
+              "emoji": "",
+              "difficulty": "medium",
+              "examples": [
+                {
+                  "en": "This is a sporty jacket.",
+                  "pl": "To sportowa kurtka."
+                }
+              ]
+            },
+            {
+              "id": "adjectives-4",
+              "en": "warm",
+              "pl": "ciepły",
+              "emoji": "",
+              "difficulty": "easy",
+              "examples": [
+                {
+                  "en": "My jumper is warm.",
+                  "pl": "Mój sweter jest ciepły."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "personality",
+          "title": "Personality adjectives",
+          "pl": "Cechy charakteru",
+          "words": [
+            {
+              "id": "personality-1",
+              "en": "clever",
+              "pl": "bystry, inteligentny",
+              "emoji": "",
+              "difficulty": "medium",
+              "examples": [
+                {
+                  "en": "She is clever.",
+                  "pl": "Ona jest bystra."
+                }
+              ]
+            },
+            {
+              "id": "personality-2",
+              "en": "friendly",
+              "pl": "przyjazny, sympatyczny",
+              "emoji": "",
+              "difficulty": "medium",
+              "examples": [
+                {
+                  "en": "He is friendly.",
+                  "pl": "On jest sympatyczny."
+                }
+              ]
+            },
+            {
+              "id": "personality-3",
+              "en": "funny",
+              "pl": "zabawny",
+              "emoji": "",
+              "difficulty": "easy",
+              "examples": [
+                {
+                  "en": "My friend is funny.",
+                  "pl": "Mój przyjaciel jest zabawny."
+                }
+              ]
+            },
+            {
+              "id": "personality-4",
+              "en": "helpful",
+              "pl": "pomocny, uczynny",
+              "emoji": "",
+              "difficulty": "hard",
+              "examples": [
+                {
+                  "en": "She is helpful.",
+                  "pl": "Ona jest pomocna."
+                }
+              ]
+            },
+            {
+              "id": "personality-5",
+              "en": "kind",
+              "pl": "miły, uprzejmy",
+              "emoji": "",
+              "difficulty": "easy",
+              "examples": [
+                {
+                  "en": "He is kind.",
+                  "pl": "On jest miły."
+                }
+              ]
+            },
+            {
+              "id": "personality-6",
+              "en": "quiet",
+              "pl": "cichy, skromny",
+              "emoji": "",
+              "difficulty": "medium",
+              "examples": [
+                {
+                  "en": "She is quiet.",
+                  "pl": "Ona jest cicha."
+                }
+              ]
+            },
+            {
+              "id": "personality-7",
+              "en": "shy",
+              "pl": "nieśmiały",
+              "emoji": "",
+              "difficulty": "medium",
+              "examples": [
+                {
+                  "en": "He is shy.",
+                  "pl": "On jest nieśmiały."
+                }
+              ]
+            },
+            {
+              "id": "personality-8",
+              "en": "sporty",
+              "pl": "wysportowany",
+              "emoji": "",
+              "difficulty": "medium",
+              "examples": [
+                {
+                  "en": "My friend is sporty.",
+                  "pl": "Mój przyjaciel jest wysportowany."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "grammar": [],
+      "reviewSets": [
+        {
+          "id": "clothes-review",
+          "title": "Powtórka: ubrania",
+          "wordIds": [
+            "clothes-1",
+            "clothes-2",
+            "clothes-3",
+            "clothes-4",
+            "clothes-5",
+            "clothes-6",
+            "clothes-7",
+            "clothes-8",
+            "clothes-9",
+            "clothes-10",
+            "clothes-11",
+            "clothes-12",
+            "clothes-13",
+            "clothes-14"
+          ],
+          "questionIds": []
+        },
+        {
+          "id": "adjectives-review",
+          "title": "Powtórka: przymiotniki i charakter",
+          "wordIds": [
+            "adjectives-1",
+            "adjectives-2",
+            "adjectives-3",
+            "adjectives-4",
+            "personality-1",
+            "personality-2",
+            "personality-3",
+            "personality-4",
+            "personality-5",
+            "personality-6",
+            "personality-7",
+            "personality-8"
+          ],
+          "questionIds": []
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Our Things",
+      "icon": "🎒",
+      "categories": [
+        {
+          "id": "possessions",
+          "title": "Possessions 2",
+          "pl": "Przedmioty",
+          "words": [
+            {
+              "id": "possessions-1",
+              "en": "charger",
+              "pl": "ładowarka",
+              "emoji": "🔌",
+              "difficulty": "medium",
+              "examples": [
+                {
+                  "en": "It's my charger.",
+                  "pl": "To moja ładowarka."
+                }
+              ]
+            },
+            {
+              "id": "possessions-2",
+              "en": "hairbrush",
+              "pl": "szczotka do włosów",
+              "emoji": "🪮",
+              "difficulty": "hard",
+              "examples": [
+                {
+                  "en": "It's her hairbrush.",
+                  "pl": "To jej szczotka do włosów."
+                }
+              ]
+            },
+            {
+              "id": "possessions-3",
+              "en": "helmet",
+              "pl": "kask",
+              "emoji": "⛑️",
+              "difficulty": "easy",
+              "examples": [
+                {
+                  "en": "It's his helmet.",
+                  "pl": "To jego kask."
+                }
+              ]
+            },
+            {
+              "id": "possessions-4",
+              "en": "sketchbook",
+              "pl": "szkicownik",
+              "emoji": "📓",
+              "difficulty": "hard",
+              "examples": [
+                {
+                  "en": "It's your sketchbook.",
+                  "pl": "To twój szkicownik."
+                }
+              ]
+            },
+            {
+              "id": "possessions-5",
+              "en": "smartwatch",
+              "pl": "inteligentny zegarek",
+              "emoji": "⌚",
+              "difficulty": "medium",
+              "examples": [
+                {
+                  "en": "It's my smartwatch.",
+                  "pl": "To mój inteligentny zegarek."
+                }
+              ]
+            },
+            {
+              "id": "possessions-6",
+              "en": "sunglasses",
+              "pl": "okulary przeciwsłoneczne",
+              "emoji": "🕶️",
+              "difficulty": "hard",
+              "examples": [
+                {
+                  "en": "They're her sunglasses.",
+                  "pl": "To jej okulary przeciwsłoneczne."
+                }
+              ]
+            },
+            {
+              "id": "possessions-7",
+              "en": "tablet",
+              "pl": "tablet",
+              "emoji": "📱",
+              "difficulty": "easy",
+              "examples": [
+                {
+                  "en": "It's our tablet.",
+                  "pl": "To nasz tablet."
+                }
+              ]
+            },
+            {
+              "id": "possessions-8",
+              "en": "water bottle",
+              "pl": "butelka na wodę",
+              "emoji": "💧",
+              "difficulty": "medium",
+              "examples": [
+                {
+                  "en": "It's their water bottle.",
+                  "pl": "To ich butelka na wodę."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "grammar": [
+        {
+          "id": "possessive-adjectives",
+          "title": "Possessive adjectives",
+          "game": "o",
+          "finalCount": 14,
+          "notes": [
+            "I → my (mój)",
+            "you → your (twój / wasz)",
+            "he → his (jego)",
+            "she → her (jej)",
+            "it → its (jego / jej)",
+            "we → our (nasz)",
+            "they → their (ich)",
+            "Słowo oznaczające posiadanie stawiamy przed rzeczownikiem.",
+            "its oznacza posiadanie, it's to skrót od it is."
+          ],
+          "examples": [
+            {
+              "en": "It's his helmet.",
+              "pl": "To jego kask."
+            },
+            {
+              "en": "They're our sunglasses.",
+              "pl": "To nasze okulary przeciwsłoneczne."
+            }
+          ],
+          "questions": [
+            {
+              "id": "own-1",
+              "type": "choice",
+              "difficulty": "easy",
+              "emoji": "🔌",
+              "title": "It's _____ charger.",
+              "task": "Właściciel: ja (I). Wybierz właściwe słowo.",
+              "a": "my",
+              "opts": [
+                "my",
+                "your",
+                "his",
+                "her"
+              ],
+              "hint": "I → my (mój). Wstaw to słowo przed nazwą przedmiotu.",
+              "ex": "It's my charger."
+            },
+            {
+              "id": "own-2",
+              "type": "choice",
+              "difficulty": "easy",
+              "emoji": "🪮",
+              "title": "It's _____ hairbrush.",
+              "task": "Właściciel: ty / wy (you). Wybierz właściwe słowo.",
+              "a": "your",
+              "opts": [
+                "your",
+                "his",
+                "her",
+                "its"
+              ],
+              "hint": "you → your (twój / wasz). Wstaw to słowo przed nazwą przedmiotu.",
+              "ex": "It's your hairbrush."
+            },
+            {
+              "id": "own-3",
+              "type": "choice",
+              "difficulty": "easy",
+              "emoji": "⛑️",
+              "title": "It's _____ helmet.",
+              "task": "Właściciel: on (he). Wybierz właściwe słowo.",
+              "a": "his",
+              "opts": [
+                "his",
+                "my",
+                "your",
+                "her"
+              ],
+              "hint": "he → his (jego). Wstaw to słowo przed nazwą przedmiotu.",
+              "ex": "It's his helmet."
+            },
+            {
+              "id": "own-4",
+              "type": "choice",
+              "difficulty": "easy",
+              "emoji": "📓",
+              "title": "It's _____ sketchbook.",
+              "task": "Właściciel: ona (she). Wybierz właściwe słowo.",
+              "a": "her",
+              "opts": [
+                "her",
+                "your",
+                "his",
+                "its"
+              ],
+              "hint": "she → her (jej). Wstaw to słowo przed nazwą przedmiotu.",
+              "ex": "It's her sketchbook."
+            },
+            {
+              "id": "own-5",
+              "type": "choice",
+              "difficulty": "easy",
+              "emoji": "⌚",
+              "title": "It's _____ smartwatch.",
+              "task": "Właściciel: robot (it). Wybierz właściwe słowo.",
+              "a": "its",
+              "opts": [
+                "its",
+                "my",
+                "your",
+                "his"
+              ],
+              "hint": "it → its (jego / jej). Wstaw to słowo przed nazwą przedmiotu.",
+              "ex": "It's its smartwatch."
+            },
+            {
+              "id": "own-6",
+              "type": "choice",
+              "difficulty": "easy",
+              "emoji": "🕶️",
+              "title": "They're _____ sunglasses.",
+              "task": "Właściciel: my (we). Wybierz właściwe słowo.",
+              "a": "our",
+              "opts": [
+                "our",
+                "your",
+                "his",
+                "her"
+              ],
+              "hint": "we → our (nasz). Wstaw to słowo przed nazwą przedmiotu.",
+              "ex": "They're our sunglasses."
+            },
+            {
+              "id": "own-7",
+              "type": "choice",
+              "difficulty": "easy",
+              "emoji": "📱",
+              "title": "It's _____ tablet.",
+              "task": "Właściciel: oni / one (they). Wybierz właściwe słowo.",
+              "a": "their",
+              "opts": [
+                "their",
+                "my",
+                "your",
+                "his"
+              ],
+              "hint": "they → their (ich). Wstaw to słowo przed nazwą przedmiotu.",
+              "ex": "It's their tablet."
+            },
+            {
+              "id": "own-8",
+              "type": "choice",
+              "difficulty": "medium",
+              "emoji": "📓",
+              "title": "It's _____ sketchbook.",
+              "task": "Właściciel: ja (I). Wybierz właściwe słowo.",
+              "a": "my",
+              "opts": [
+                "my",
+                "his",
+                "her",
+                "its"
+              ],
+              "hint": "I → my (mój). Wstaw to słowo przed nazwą przedmiotu.",
+              "ex": "It's my sketchbook."
+            },
+            {
+              "id": "own-9",
+              "type": "choice",
+              "difficulty": "medium",
+              "emoji": "⌚",
+              "title": "It's _____ smartwatch.",
+              "task": "Właściciel: ty / wy (you). Wybierz właściwe słowo.",
+              "a": "your",
+              "opts": [
+                "your",
+                "my",
+                "his",
+                "her"
+              ],
+              "hint": "you → your (twój / wasz). Wstaw to słowo przed nazwą przedmiotu.",
+              "ex": "It's your smartwatch."
+            },
+            {
+              "id": "own-10",
+              "type": "choice",
+              "difficulty": "medium",
+              "emoji": "🕶️",
+              "title": "They're _____ sunglasses.",
+              "task": "Właściciel: on (he). Wybierz właściwe słowo.",
+              "a": "his",
+              "opts": [
+                "his",
+                "your",
+                "her",
+                "its"
+              ],
+              "hint": "he → his (jego). Wstaw to słowo przed nazwą przedmiotu.",
+              "ex": "They're his sunglasses."
+            },
+            {
+              "id": "own-11",
+              "type": "choice",
+              "difficulty": "medium",
+              "emoji": "📱",
+              "title": "It's _____ tablet.",
+              "task": "Właściciel: ona (she). Wybierz właściwe słowo.",
+              "a": "her",
+              "opts": [
+                "her",
+                "my",
+                "your",
+                "his"
+              ],
+              "hint": "she → her (jej). Wstaw to słowo przed nazwą przedmiotu.",
+              "ex": "It's her tablet."
+            },
+            {
+              "id": "own-12",
+              "type": "choice",
+              "difficulty": "medium",
+              "emoji": "💧",
+              "title": "It's _____ water bottle.",
+              "task": "Właściciel: robot (it). Wybierz właściwe słowo.",
+              "a": "its",
+              "opts": [
+                "its",
+                "your",
+                "his",
+                "her"
+              ],
+              "hint": "it → its (jego / jej). Wstaw to słowo przed nazwą przedmiotu.",
+              "ex": "It's its water bottle."
+            },
+            {
+              "id": "own-13",
+              "type": "choice",
+              "difficulty": "medium",
+              "emoji": "🔌",
+              "title": "It's _____ charger.",
+              "task": "Właściciel: my (we). Wybierz właściwe słowo.",
+              "a": "our",
+              "opts": [
+                "our",
+                "my",
+                "your",
+                "his"
+              ],
+              "hint": "we → our (nasz). Wstaw to słowo przed nazwą przedmiotu.",
+              "ex": "It's our charger."
+            },
+            {
+              "id": "own-14",
+              "type": "choice",
+              "difficulty": "medium",
+              "emoji": "🪮",
+              "title": "It's _____ hairbrush.",
+              "task": "Właściciel: oni / one (they). Wybierz właściwe słowo.",
+              "a": "their",
+              "opts": [
+                "their",
+                "your",
+                "his",
+                "her"
+              ],
+              "hint": "they → their (ich). Wstaw to słowo przed nazwą przedmiotu.",
+              "ex": "It's their hairbrush."
+            }
+          ]
+        },
+        {
+          "id": "whose",
+          "title": "Whose…? / Possessive 's",
+          "game": "q",
+          "finalCount": 6,
+          "notes": [
+            "Whose = czyj / czyja / czyje. Do imienia dodajemy 's.",
+            "Jedna rzecz: Whose … is it? / It's …",
+            "Liczba mnoga: Whose … are they? / They're …"
+          ],
+          "examples": [
+            {
+              "en": "Whose helmet is it? It's Tom's.",
+              "pl": "Czyj to kask? To kask Toma."
+            },
+            {
+              "en": "Whose sunglasses are they? They're Anna's.",
+              "pl": "Czyje to okulary przeciwsłoneczne? To okulary Anny."
+            }
+          ],
+          "questions": [
+            {
+              "id": "whose-1",
+              "difficulty": "easy",
+              "emoji": "🔌",
+              "type": "choice",
+              "title": "Whose charger is it?",
+              "task": "Właściciel: Tom. Wybierz odpowiedź.",
+              "a": "It's Tom's.",
+              "opts": [
+                "It's Tom's.",
+                "They're Tom's.",
+                "It's Tom.",
+                "It's Toms'."
+              ],
+              "hint": "Whose = czyj / czyja / czyje. Jedna rzecz: użyj is it w pytaniu i It's w odpowiedzi. Dodaj 's do imienia."
+            },
+            {
+              "id": "whose-2",
+              "difficulty": "medium",
+              "emoji": "🪮",
+              "type": "write",
+              "paper": true,
+              "title": "szczotka do włosów",
+              "task": "Napisz po angielsku pytanie o to, do kogo należy ten przedmiot.",
+              "a": "Whose hairbrush is it?",
+              "hint": "Whose + hairbrush + is it?"
+            },
+            {
+              "id": "whose-3",
+              "difficulty": "medium",
+              "emoji": "⛑️",
+              "type": "write",
+              "paper": true,
+              "title": "Whose helmet is it?",
+              "task": "Właściciel: Max. Napisz odpowiedź pełnym zdaniem.",
+              "a": "It's Max's.",
+              "alt": [
+                "It's Max's helmet.",
+                "It is Max's.",
+                "It is Max's helmet."
+              ],
+              "hint": "Whose = czyj / czyja / czyje. Jedna rzecz: użyj is it w pytaniu i It's w odpowiedzi. Dodaj 's do imienia."
+            },
+            {
+              "id": "whose-4",
+              "difficulty": "easy",
+              "emoji": "📓",
+              "type": "choice",
+              "title": "Whose sketchbook is it?",
+              "task": "Właściciel: Kate. Wybierz odpowiedź.",
+              "a": "It's Kate's.",
+              "opts": [
+                "It's Kate's.",
+                "They're Kate's.",
+                "It's Kate.",
+                "It's Kates'."
+              ],
+              "hint": "Whose = czyj / czyja / czyje. Jedna rzecz: użyj is it w pytaniu i It's w odpowiedzi. Dodaj 's do imienia."
+            },
+            {
+              "id": "whose-5",
+              "difficulty": "medium",
+              "emoji": "⌚",
+              "type": "write",
+              "paper": true,
+              "title": "inteligentny zegarek",
+              "task": "Napisz po angielsku pytanie o to, do kogo należy ten przedmiot.",
+              "a": "Whose smartwatch is it?",
+              "hint": "Whose + smartwatch + is it?"
+            },
+            {
+              "id": "whose-6",
+              "difficulty": "medium",
+              "emoji": "🕶️",
+              "type": "write",
+              "paper": true,
+              "title": "Whose sunglasses are they?",
+              "task": "Właściciel: Ben. Napisz odpowiedź pełnym zdaniem.",
+              "a": "They're Ben's.",
+              "alt": [
+                "They're Ben's sunglasses.",
+                "They are Ben's.",
+                "They are Ben's sunglasses."
+              ],
+              "hint": "Whose = czyj / czyja / czyje. Sunglasses: użyj are they w pytaniu i They're w odpowiedzi. Dodaj 's do imienia."
+            },
+            {
+              "id": "whose-7",
+              "difficulty": "easy",
+              "emoji": "📱",
+              "type": "choice",
+              "title": "Whose tablet is it?",
+              "task": "Właściciel: Emma. Wybierz odpowiedź.",
+              "a": "It's Emma's.",
+              "opts": [
+                "It's Emma's.",
+                "They're Emma's.",
+                "It's Emma.",
+                "It's Emmas'."
+              ],
+              "hint": "Whose = czyj / czyja / czyje. Jedna rzecz: użyj is it w pytaniu i It's w odpowiedzi. Dodaj 's do imienia."
+            },
+            {
+              "id": "whose-8",
+              "difficulty": "medium",
+              "emoji": "💧",
+              "type": "write",
+              "paper": true,
+              "title": "butelka na wodę",
+              "task": "Napisz po angielsku pytanie o to, do kogo należy ten przedmiot.",
+              "a": "Whose water bottle is it?",
+              "hint": "Whose + water bottle + is it?"
+            },
+            {
+              "id": "whose-9",
+              "difficulty": "medium",
+              "emoji": "🔌",
+              "type": "write",
+              "paper": true,
+              "title": "ładowarka",
+              "task": "Napisz po angielsku pytanie o to, do kogo należy ten przedmiot.",
+              "a": "Whose charger is it?",
+              "hint": "Whose + charger + is it?"
+            },
+            {
+              "id": "whose-10",
+              "difficulty": "medium",
+              "emoji": "🪮",
+              "type": "write",
+              "paper": true,
+              "title": "Whose hairbrush is it?",
+              "task": "Właściciel: Lucy. Napisz odpowiedź pełnym zdaniem.",
+              "a": "It's Lucy's.",
+              "alt": [
+                "It's Lucy's hairbrush.",
+                "It is Lucy's.",
+                "It is Lucy's hairbrush."
+              ],
+              "hint": "Whose = czyj / czyja / czyje. Jedna rzecz: użyj is it w pytaniu i It's w odpowiedzi. Dodaj 's do imienia."
+            },
+            {
+              "id": "whose-11",
+              "difficulty": "easy",
+              "emoji": "⛑️",
+              "type": "choice",
+              "title": "Whose helmet is it?",
+              "task": "Właściciel: Ben. Wybierz odpowiedź.",
+              "a": "It's Ben's.",
+              "opts": [
+                "It's Ben's.",
+                "They're Ben's.",
+                "It's Ben.",
+                "It's Bens'."
+              ],
+              "hint": "Whose = czyj / czyja / czyje. Jedna rzecz: użyj is it w pytaniu i It's w odpowiedzi. Dodaj 's do imienia."
+            },
+            {
+              "id": "whose-12",
+              "difficulty": "medium",
+              "emoji": "📓",
+              "type": "write",
+              "paper": true,
+              "title": "szkicownik",
+              "task": "Napisz po angielsku pytanie o to, do kogo należy ten przedmiot.",
+              "a": "Whose sketchbook is it?",
+              "hint": "Whose + sketchbook + is it?"
+            },
+            {
+              "id": "whose-13",
+              "difficulty": "medium",
+              "emoji": "⌚",
+              "type": "write",
+              "paper": true,
+              "title": "Whose smartwatch is it?",
+              "task": "Właściciel: Sam. Napisz odpowiedź pełnym zdaniem.",
+              "a": "It's Sam's.",
+              "alt": [
+                "It's Sam's smartwatch.",
+                "It is Sam's.",
+                "It is Sam's smartwatch."
+              ],
+              "hint": "Whose = czyj / czyja / czyje. Jedna rzecz: użyj is it w pytaniu i It's w odpowiedzi. Dodaj 's do imienia."
+            },
+            {
+              "id": "whose-14",
+              "difficulty": "easy",
+              "emoji": "🕶️",
+              "type": "choice",
+              "title": "Whose sunglasses are they?",
+              "task": "Właściciel: Tom. Wybierz odpowiedź.",
+              "a": "They're Tom's.",
+              "opts": [
+                "They're Tom's.",
+                "It's Tom's.",
+                "They're Tom.",
+                "They're Toms'."
+              ],
+              "hint": "Whose = czyj / czyja / czyje. Sunglasses: użyj are they w pytaniu i They're w odpowiedzi. Dodaj 's do imienia."
+            },
+            {
+              "id": "whose-15",
+              "difficulty": "medium",
+              "emoji": "📱",
+              "type": "write",
+              "paper": true,
+              "title": "tablet",
+              "task": "Napisz po angielsku pytanie o to, do kogo należy ten przedmiot.",
+              "a": "Whose tablet is it?",
+              "hint": "Whose + tablet + is it?"
+            },
+            {
+              "id": "whose-16",
+              "difficulty": "medium",
+              "emoji": "💧",
+              "type": "write",
+              "paper": true,
+              "title": "Whose water bottle is it?",
+              "task": "Właściciel: Max. Napisz odpowiedź pełnym zdaniem.",
+              "a": "It's Max's.",
+              "alt": [
+                "It's Max's water bottle.",
+                "It is Max's.",
+                "It is Max's water bottle."
+              ],
+              "hint": "Whose = czyj / czyja / czyje. Jedna rzecz: użyj is it w pytaniu i It's w odpowiedzi. Dodaj 's do imienia."
+            }
+          ]
+        },
+        {
+          "id": "sentence-builder",
+          "title": "Sentence Builder",
+          "game": "b",
+          "finalCount": 2,
+          "notes": [
+            "Najpierw zapisz zdanie na kartce, następnie ułóż je z wyrazów."
+          ],
+          "examples": [
+            {
+              "en": "It's my water bottle.",
+              "pl": "To moja butelka na wodę."
+            }
+          ],
+          "questions": [
+            {
+              "id": "build-1",
+              "type": "build",
+              "difficulty": "medium",
+              "paper": true,
+              "emoji": "🔌",
+              "title": "Zapytaj, do kogo należy: ładowarka.",
+              "task": "Najpierw zapisz zdanie na kartce. Potem ułóż je z klocków.",
+              "a": "Whose charger is it?",
+              "hint": "Whose + nazwa rzeczy + is it?"
+            },
+            {
+              "id": "build-2",
+              "type": "build",
+              "difficulty": "medium",
+              "paper": true,
+              "emoji": "🪮",
+              "title": "szczotka do włosów · właściciel: ty / wy (you)",
+              "task": "Najpierw zapisz zdanie na kartce. Potem ułóż je z klocków.",
+              "a": "It's your hairbrush.",
+              "hint": "It's + your + nazwa rzeczy."
+            },
+            {
+              "id": "build-3",
+              "type": "build",
+              "difficulty": "medium",
+              "paper": true,
+              "emoji": "⛑️",
+              "title": "kask · właściciel: Max",
+              "task": "Najpierw zapisz zdanie na kartce. Potem ułóż je z klocków.",
+              "a": "It's Max's helmet.",
+              "hint": "It's + Max's + nazwa rzeczy."
+            },
+            {
+              "id": "build-4",
+              "type": "build",
+              "difficulty": "medium",
+              "paper": true,
+              "emoji": "📓",
+              "title": "Zapytaj, do kogo należy: szkicownik.",
+              "task": "Najpierw zapisz zdanie na kartce. Potem ułóż je z klocków.",
+              "a": "Whose sketchbook is it?",
+              "hint": "Whose + nazwa rzeczy + is it?"
+            },
+            {
+              "id": "build-5",
+              "type": "build",
+              "difficulty": "medium",
+              "paper": true,
+              "emoji": "⌚",
+              "title": "inteligentny zegarek · właściciel: robot (it)",
+              "task": "Najpierw zapisz zdanie na kartce. Potem ułóż je z klocków.",
+              "a": "It's its smartwatch.",
+              "hint": "It's + its + nazwa rzeczy."
+            },
+            {
+              "id": "build-6",
+              "type": "build",
+              "difficulty": "medium",
+              "paper": true,
+              "emoji": "🕶️",
+              "title": "okulary przeciwsłoneczne · właściciel: Ben",
+              "task": "Najpierw zapisz zdanie na kartce. Potem ułóż je z klocków.",
+              "a": "They're Ben's sunglasses.",
+              "hint": "They're + Ben's + nazwa rzeczy."
+            },
+            {
+              "id": "build-7",
+              "type": "build",
+              "difficulty": "medium",
+              "paper": true,
+              "emoji": "📱",
+              "title": "Zapytaj, do kogo należy: tablet.",
+              "task": "Najpierw zapisz zdanie na kartce. Potem ułóż je z klocków.",
+              "a": "Whose tablet is it?",
+              "hint": "Whose + nazwa rzeczy + is it?"
+            },
+            {
+              "id": "build-8",
+              "type": "build",
+              "difficulty": "medium",
+              "paper": true,
+              "emoji": "💧",
+              "title": "butelka na wodę · właściciel: ja (I)",
+              "task": "Najpierw zapisz zdanie na kartce. Potem ułóż je z klocków.",
+              "a": "It's my water bottle.",
+              "hint": "It's + my + nazwa rzeczy."
+            },
+            {
+              "id": "build-9",
+              "type": "build",
+              "difficulty": "hard",
+              "paper": true,
+              "emoji": "🔌",
+              "title": "ładowarka · właściciel: Tom",
+              "task": "Najpierw zapisz zdanie na kartce. Potem ułóż je z klocków.",
+              "a": "It's Tom's charger.",
+              "hint": "It's + Tom's + nazwa rzeczy."
+            },
+            {
+              "id": "build-10",
+              "type": "build",
+              "difficulty": "hard",
+              "paper": true,
+              "emoji": "🪮",
+              "title": "Zapytaj, do kogo należy: szczotka do włosów.",
+              "task": "Najpierw zapisz zdanie na kartce. Potem ułóż je z klocków.",
+              "a": "Whose hairbrush is it?",
+              "hint": "Whose + nazwa rzeczy + is it?"
+            },
+            {
+              "id": "build-11",
+              "type": "build",
+              "difficulty": "hard",
+              "paper": true,
+              "emoji": "⛑️",
+              "title": "kask · właściciel: my (we)",
+              "task": "Najpierw zapisz zdanie na kartce. Potem ułóż je z klocków.",
+              "a": "It's our helmet.",
+              "hint": "It's + our + nazwa rzeczy."
+            },
+            {
+              "id": "build-12",
+              "type": "build",
+              "difficulty": "hard",
+              "paper": true,
+              "emoji": "📓",
+              "title": "szkicownik · właściciel: Kate",
+              "task": "Najpierw zapisz zdanie na kartce. Potem ułóż je z klocków.",
+              "a": "It's Kate's sketchbook.",
+              "hint": "It's + Kate's + nazwa rzeczy."
+            },
+            {
+              "id": "build-13",
+              "type": "build",
+              "difficulty": "hard",
+              "paper": true,
+              "emoji": "⌚",
+              "title": "Zapytaj, do kogo należy: inteligentny zegarek.",
+              "task": "Najpierw zapisz zdanie na kartce. Potem ułóż je z klocków.",
+              "a": "Whose smartwatch is it?",
+              "hint": "Whose + nazwa rzeczy + is it?"
+            },
+            {
+              "id": "build-14",
+              "type": "build",
+              "difficulty": "hard",
+              "paper": true,
+              "emoji": "🕶️",
+              "title": "okulary przeciwsłoneczne · właściciel: ty / wy (you)",
+              "task": "Najpierw zapisz zdanie na kartce. Potem ułóż je z klocków.",
+              "a": "They're your sunglasses.",
+              "hint": "They're + your + nazwa rzeczy."
+            },
+            {
+              "id": "build-15",
+              "type": "build",
+              "difficulty": "hard",
+              "paper": true,
+              "emoji": "📱",
+              "title": "tablet · właściciel: Emma",
+              "task": "Najpierw zapisz zdanie na kartce. Potem ułóż je z klocków.",
+              "a": "It's Emma's tablet.",
+              "hint": "It's + Emma's + nazwa rzeczy."
+            },
+            {
+              "id": "build-16",
+              "type": "build",
+              "difficulty": "hard",
+              "paper": true,
+              "emoji": "💧",
+              "title": "Zapytaj, do kogo należy: butelka na wodę.",
+              "task": "Najpierw zapisz zdanie na kartce. Potem ułóż je z klocków.",
+              "a": "Whose water bottle is it?",
+              "hint": "Whose + nazwa rzeczy + is it?"
+            }
+          ]
+        }
+      ],
+      "reviewSets": [
+        {
+          "id": "possessions-review",
+          "title": "Powtórka: słówka",
+          "wordIds": [
+            "possessions-1",
+            "possessions-2",
+            "possessions-3",
+            "possessions-4",
+            "possessions-5",
+            "possessions-6",
+            "possessions-7",
+            "possessions-8"
+          ],
+          "questionIds": []
+        },
+        {
+          "id": "grammar-review",
+          "title": "Powtórka: posiadanie",
+          "wordIds": [],
+          "questionIds": [
+            "own-1",
+            "own-2",
+            "own-3",
+            "own-4",
+            "own-5",
+            "own-6",
+            "own-7",
+            "own-8",
+            "own-9",
+            "own-10",
+            "own-11",
+            "own-12",
+            "own-13",
+            "own-14",
+            "whose-1",
+            "whose-2",
+            "whose-3",
+            "whose-4",
+            "whose-5",
+            "whose-6",
+            "whose-7",
+            "whose-8",
+            "whose-9",
+            "whose-10",
+            "whose-11",
+            "whose-12",
+            "whose-13",
+            "whose-14",
+            "whose-15",
+            "whose-16",
+            "build-1",
+            "build-2",
+            "build-3",
+            "build-4",
+            "build-5",
+            "build-6",
+            "build-7",
+            "build-8",
+            "build-9",
+            "build-10",
+            "build-11",
+            "build-12",
+            "build-13",
+            "build-14",
+            "build-15",
+            "build-16"
+          ]
+        }
+      ]
+    }
+  ]
 }
