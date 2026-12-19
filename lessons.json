@@ -418,7 +418,7 @@
         {
           "id": "possessions",
           "title": "Possessions 2",
-          "pl": "Przedmioty",
+          "pl": "Moje rzeczy 2",
           "words": [
             {
               "id": "possessions-1",
@@ -523,6 +523,353 @@
                   "pl": "To ich butelka na wodę."
                 }
               ]
+            }
+          ]
+        },
+        {
+          "id": "possessions-one",
+          "title": "Possessions 1",
+          "pl": "Moje rzeczy 1",
+          "words": [
+            {
+              "id": "possessions-one-1",
+              "en": "board game",
+              "pl": "gra planszowa",
+              "emoji": "🎲",
+              "difficulty": "medium",
+              "examples": []
+            },
+            {
+              "id": "possessions-one-2",
+              "en": "electric toothbrush",
+              "pl": "elektryczna szczoteczka do zębów",
+              "emoji": "🪥",
+              "difficulty": "medium",
+              "examples": []
+            },
+            {
+              "id": "possessions-one-3",
+              "en": "games console",
+              "pl": "konsola do gier",
+              "emoji": "🎮",
+              "difficulty": "medium",
+              "examples": []
+            },
+            {
+              "id": "possessions-one-4",
+              "en": "guitar",
+              "pl": "gitara",
+              "emoji": "🎸",
+              "difficulty": "easy",
+              "examples": []
+            },
+            {
+              "id": "possessions-one-5",
+              "en": "laptop",
+              "pl": "laptop",
+              "emoji": "💻",
+              "difficulty": "easy",
+              "examples": []
+            },
+            {
+              "id": "possessions-one-6",
+              "en": "skateboard",
+              "pl": "deskorolka",
+              "emoji": "🛹",
+              "difficulty": "easy",
+              "examples": []
+            }
+          ]
+        },
+        {
+          "id": "household",
+          "title": "Household objects",
+          "pl": "Przedmioty w domu",
+          "words": [
+            {
+              "id": "household-1",
+              "en": "armchair",
+              "pl": "fotel",
+              "emoji": "🪑",
+              "difficulty": "easy",
+              "examples": []
+            },
+            {
+              "id": "household-2",
+              "en": "bed",
+              "pl": "łóżko",
+              "emoji": "🛏️",
+              "difficulty": "easy",
+              "examples": []
+            },
+            {
+              "id": "household-3",
+              "en": "bookcase",
+              "pl": "regał na książki",
+              "emoji": "📚",
+              "difficulty": "easy",
+              "examples": []
+            },
+            {
+              "id": "household-4",
+              "en": "box",
+              "pl": "pudełko",
+              "emoji": "📦",
+              "difficulty": "easy",
+              "examples": []
+            },
+            {
+              "id": "household-5",
+              "en": "cupboard",
+              "pl": "szafka",
+              "emoji": "🚪",
+              "difficulty": "easy",
+              "examples": []
+            },
+            {
+              "id": "household-6",
+              "en": "lamp",
+              "pl": "lampa",
+              "emoji": "💡",
+              "difficulty": "easy",
+              "examples": []
+            },
+            {
+              "id": "household-7",
+              "en": "mirror",
+              "pl": "lustro",
+              "emoji": "🪞",
+              "difficulty": "easy",
+              "examples": []
+            },
+            {
+              "id": "household-8",
+              "en": "plant",
+              "pl": "roślina",
+              "emoji": "🪴",
+              "difficulty": "easy",
+              "examples": []
+            },
+            {
+              "id": "household-9",
+              "en": "poster",
+              "pl": "plakat",
+              "emoji": "🖼️",
+              "difficulty": "easy",
+              "examples": []
+            },
+            {
+              "id": "household-10",
+              "en": "rug",
+              "pl": "chodnik, dywanik",
+              "emoji": "",
+              "difficulty": "easy",
+              "examples": []
+            },
+            {
+              "id": "household-11",
+              "en": "shelf",
+              "pl": "półka",
+              "emoji": "",
+              "difficulty": "easy",
+              "examples": []
+            },
+            {
+              "id": "household-12",
+              "en": "sofa",
+              "pl": "sofa",
+              "emoji": "🛋️",
+              "difficulty": "easy",
+              "examples": []
+            },
+            {
+              "id": "household-13",
+              "en": "table",
+              "pl": "stół",
+              "emoji": "",
+              "difficulty": "easy",
+              "examples": []
+            },
+            {
+              "id": "household-14",
+              "en": "wardrobe",
+              "pl": "garderoba, szafa na ubrania",
+              "emoji": "🚪",
+              "difficulty": "easy",
+              "examples": []
+            }
+          ]
+        },
+        {
+          "id": "place",
+          "title": "Prepositions of place",
+          "pl": "Przyimki miejsca",
+          "words": [
+            {
+              "id": "place-1",
+              "en": "behind",
+              "pl": "za",
+              "emoji": "",
+              "difficulty": "easy",
+              "examples": []
+            },
+            {
+              "id": "place-2",
+              "en": "in",
+              "pl": "w",
+              "emoji": "",
+              "difficulty": "easy",
+              "examples": []
+            },
+            {
+              "id": "place-3",
+              "en": "in front of",
+              "pl": "przed",
+              "emoji": "",
+              "difficulty": "medium",
+              "examples": []
+            },
+            {
+              "id": "place-4",
+              "en": "next to",
+              "pl": "obok",
+              "emoji": "",
+              "difficulty": "medium",
+              "examples": []
+            },
+            {
+              "id": "place-5",
+              "en": "on",
+              "pl": "na",
+              "emoji": "",
+              "difficulty": "easy",
+              "examples": []
+            },
+            {
+              "id": "place-6",
+              "en": "under",
+              "pl": "pod",
+              "emoji": "",
+              "difficulty": "easy",
+              "examples": []
+            }
+          ]
+        },
+        {
+          "id": "real-english",
+          "title": "Real English",
+          "pl": "Przydatne zwroty",
+          "words": [
+            {
+              "id": "real-english-1",
+              "en": "Help me, please.",
+              "pl": "Pomóż mi, proszę.",
+              "emoji": "",
+              "difficulty": "medium",
+              "examples": []
+            },
+            {
+              "id": "real-english-2",
+              "en": "What's happening?",
+              "pl": "Co się dzieje?",
+              "emoji": "",
+              "difficulty": "medium",
+              "examples": []
+            },
+            {
+              "id": "real-english-3",
+              "en": "It's my fault.",
+              "pl": "To moja wina.",
+              "emoji": "",
+              "difficulty": "medium",
+              "examples": []
+            },
+            {
+              "id": "real-english-4",
+              "en": "What a great idea!",
+              "pl": "Cóż za świetny pomysł!",
+              "emoji": "",
+              "difficulty": "medium",
+              "examples": []
+            }
+          ]
+        },
+        {
+          "id": "prices",
+          "title": "Asking and answering about a price",
+          "pl": "Pytanie o cenę i zakupy",
+          "words": [
+            {
+              "id": "prices-1",
+              "en": "How much is this skateboard?",
+              "pl": "Ile kosztuje ta deskorolka?",
+              "emoji": "🛹",
+              "difficulty": "hard",
+              "examples": []
+            },
+            {
+              "id": "prices-2",
+              "en": "How much is it?",
+              "pl": "Ile to kosztuje?",
+              "emoji": "",
+              "difficulty": "medium",
+              "examples": []
+            },
+            {
+              "id": "prices-3",
+              "en": "It's £6.50.",
+              "pl": "To kosztuje 6 funtów i 50 pensów.",
+              "emoji": "",
+              "difficulty": "medium",
+              "examples": []
+            },
+            {
+              "id": "prices-4",
+              "en": "Can I have the skateboard and the helmet, please?",
+              "pl": "Poproszę deskorolkę i kask.",
+              "emoji": "",
+              "difficulty": "hard",
+              "examples": []
+            },
+            {
+              "id": "prices-5",
+              "en": "That's £9.50.",
+              "pl": "To będzie razem 9 funtów i 50 pensów.",
+              "emoji": "",
+              "difficulty": "medium",
+              "examples": []
+            },
+            {
+              "id": "prices-6",
+              "en": "Here's £10.",
+              "pl": "Proszę, 10 funtów.",
+              "emoji": "",
+              "difficulty": "medium",
+              "examples": []
+            },
+            {
+              "id": "prices-7",
+              "en": "That's 50p change.",
+              "pl": "Proszę, 50 pensów reszty.",
+              "emoji": "",
+              "difficulty": "medium",
+              "examples": []
+            },
+            {
+              "id": "prices-8",
+              "en": "Anything else?",
+              "pl": "Czy coś jeszcze?",
+              "emoji": "",
+              "difficulty": "medium",
+              "examples": []
+            },
+            {
+              "id": "prices-9",
+              "en": "No, thank you!",
+              "pl": "Nie, dziękuję!",
+              "emoji": "",
+              "difficulty": "medium",
+              "examples": []
             }
           ]
         }
@@ -1236,6 +1583,378 @@
               "hint": "Whose + nazwa rzeczy + is it?"
             }
           ]
+        },
+        {
+          "id": "demonstratives",
+          "title": "This, that, these, those",
+          "game": "g",
+          "notes": [
+            "this i these — blisko; that i those — daleko.",
+            "this / that + is: jedna rzecz.",
+            "these / those + are: więcej niż jedna rzecz."
+          ],
+          "examples": [
+            {
+              "en": "This is my tablet.",
+              "pl": "To jest mój tablet (blisko)."
+            },
+            {
+              "en": "Those are my plants.",
+              "pl": "Tamte to moje rośliny (daleko)."
+            }
+          ],
+          "finalCount": 6,
+          "questions": [
+            {
+              "id": "demo-1",
+              "type": "choice",
+              "difficulty": "medium",
+              "title": "_____ is my tablet.",
+              "task": "Wskazujesz: tablet · blisko · jeden przedmiot.",
+              "a": "this",
+              "opts": [
+                "this",
+                "that",
+                "these",
+                "those"
+              ],
+              "hint": "this = to / ten / ta, jedna rzecz blisko.",
+              "ex": "This is my tablet."
+            },
+            {
+              "id": "demo-2",
+              "type": "choice",
+              "difficulty": "medium",
+              "title": "_____ is my armchair.",
+              "task": "Wskazujesz: fotel · daleko · jeden przedmiot.",
+              "a": "that",
+              "opts": [
+                "this",
+                "that",
+                "these",
+                "those"
+              ],
+              "hint": "that = tamto / tamten / tamta, jedna rzecz daleko.",
+              "ex": "That is my armchair."
+            },
+            {
+              "id": "demo-3",
+              "type": "choice",
+              "difficulty": "medium",
+              "title": "_____ are my books.",
+              "task": "Wskazujesz: książki · blisko · kilka przedmiotów.",
+              "a": "these",
+              "opts": [
+                "this",
+                "that",
+                "these",
+                "those"
+              ],
+              "hint": "these = te, kilka rzeczy blisko.",
+              "ex": "These are my books."
+            },
+            {
+              "id": "demo-4",
+              "type": "choice",
+              "difficulty": "medium",
+              "title": "_____ are my plants.",
+              "task": "Wskazujesz: rośliny · daleko · kilka przedmiotów.",
+              "a": "those",
+              "opts": [
+                "this",
+                "that",
+                "these",
+                "those"
+              ],
+              "hint": "those = tamte, kilka rzeczy daleko.",
+              "ex": "Those are my plants."
+            },
+            {
+              "id": "demo-5",
+              "type": "choice",
+              "difficulty": "medium",
+              "title": "_____ is my helmet.",
+              "task": "Wskazujesz: kask · blisko · jeden przedmiot.",
+              "a": "this",
+              "opts": [
+                "this",
+                "that",
+                "these",
+                "those"
+              ],
+              "hint": "this = to / ten / ta, jedna rzecz blisko.",
+              "ex": "This is my helmet."
+            },
+            {
+              "id": "demo-6",
+              "type": "choice",
+              "difficulty": "medium",
+              "title": "_____ is my sofa.",
+              "task": "Wskazujesz: sofa · daleko · jeden przedmiot.",
+              "a": "that",
+              "opts": [
+                "this",
+                "that",
+                "these",
+                "those"
+              ],
+              "hint": "that = tamto / tamten / tamta, jedna rzecz daleko.",
+              "ex": "That is my sofa."
+            },
+            {
+              "id": "demo-7",
+              "type": "choice",
+              "difficulty": "medium",
+              "title": "_____ are my sunglasses.",
+              "task": "Wskazujesz: okulary przeciwsłoneczne · blisko · kilka przedmiotów.",
+              "a": "these",
+              "opts": [
+                "this",
+                "that",
+                "these",
+                "those"
+              ],
+              "hint": "these = te, kilka rzeczy blisko.",
+              "ex": "These are my sunglasses."
+            },
+            {
+              "id": "demo-8",
+              "type": "choice",
+              "difficulty": "medium",
+              "title": "_____ are my posters.",
+              "task": "Wskazujesz: plakaty · daleko · kilka przedmiotów.",
+              "a": "those",
+              "opts": [
+                "this",
+                "that",
+                "these",
+                "those"
+              ],
+              "hint": "those = tamte, kilka rzeczy daleko.",
+              "ex": "Those are my posters."
+            },
+            {
+              "id": "demo-9",
+              "type": "choice",
+              "difficulty": "medium",
+              "title": "_____ is my guitar.",
+              "task": "Wskazujesz: gitara · blisko · jeden przedmiot.",
+              "a": "this",
+              "opts": [
+                "this",
+                "that",
+                "these",
+                "those"
+              ],
+              "hint": "this = to / ten / ta, jedna rzecz blisko.",
+              "ex": "This is my guitar."
+            },
+            {
+              "id": "demo-10",
+              "type": "choice",
+              "difficulty": "medium",
+              "title": "_____ is my wardrobe.",
+              "task": "Wskazujesz: szafa · daleko · jeden przedmiot.",
+              "a": "that",
+              "opts": [
+                "this",
+                "that",
+                "these",
+                "those"
+              ],
+              "hint": "that = tamto / tamten / tamta, jedna rzecz daleko.",
+              "ex": "That is my wardrobe."
+            },
+            {
+              "id": "demo-11",
+              "type": "choice",
+              "difficulty": "medium",
+              "title": "_____ are my water bottles.",
+              "task": "Wskazujesz: butelki na wodę · blisko · kilka przedmiotów.",
+              "a": "these",
+              "opts": [
+                "this",
+                "that",
+                "these",
+                "those"
+              ],
+              "hint": "these = te, kilka rzeczy blisko.",
+              "ex": "These are my water bottles."
+            },
+            {
+              "id": "demo-12",
+              "type": "choice",
+              "difficulty": "medium",
+              "title": "_____ are my lamps.",
+              "task": "Wskazujesz: lampy · daleko · kilka przedmiotów.",
+              "a": "those",
+              "opts": [
+                "this",
+                "that",
+                "these",
+                "those"
+              ],
+              "hint": "those = tamte, kilka rzeczy daleko.",
+              "ex": "Those are my lamps."
+            },
+            {
+              "id": "demo-13",
+              "type": "write",
+              "paper": true,
+              "difficulty": "hard",
+              "title": "To jest mój laptop. (blisko)",
+              "task": "Zapisz całe zdanie po angielsku.",
+              "a": "This is my laptop.",
+              "hint": "this = to / ten / ta, jedna rzecz blisko. Użyj is i my."
+            },
+            {
+              "id": "demo-14",
+              "type": "write",
+              "paper": true,
+              "difficulty": "hard",
+              "title": "Tamto jest moje łóżko. (daleko)",
+              "task": "Zapisz całe zdanie po angielsku.",
+              "a": "That is my bed.",
+              "hint": "that = tamto / tamten / tamta, jedna rzecz daleko. Użyj is i my."
+            },
+            {
+              "id": "demo-15",
+              "type": "write",
+              "paper": true,
+              "difficulty": "hard",
+              "title": "To są moje książki. (blisko)",
+              "task": "Zapisz całe zdanie po angielsku.",
+              "a": "These are my books.",
+              "hint": "these = te, kilka rzeczy blisko. Użyj are i my."
+            },
+            {
+              "id": "demo-16",
+              "type": "write",
+              "paper": true,
+              "difficulty": "hard",
+              "title": "Tamte to moje rośliny. (daleko)",
+              "task": "Zapisz całe zdanie po angielsku.",
+              "a": "Those are my plants.",
+              "hint": "those = tamte, kilka rzeczy daleko. Użyj are i my."
+            }
+          ]
+        },
+        {
+          "id": "prepositions",
+          "title": "Prepositions of place",
+          "game": "g",
+          "notes": [
+            "behind — za; in — w; in front of — przed; next to — obok; on — na; under — pod."
+          ],
+          "examples": [
+            {
+              "en": "The book is on the table.",
+              "pl": "Książka jest na stole."
+            },
+            {
+              "en": "The cat is under the bed.",
+              "pl": "Kot jest pod łóżkiem."
+            }
+          ],
+          "finalCount": 4,
+          "questions": [
+            {
+              "id": "place-q-1",
+              "type": "choice",
+              "difficulty": "medium",
+              "title": "The bag is _____ the table.",
+              "task": "Wybierz przyimek: torba pod stołem",
+              "a": "under",
+              "opts": [
+                "under",
+                "behind",
+                "in",
+                "in front of"
+              ],
+              "hint": "Podpowiedź: pod = under.",
+              "ex": "The bag is under the table."
+            },
+            {
+              "id": "place-q-2",
+              "type": "choice",
+              "difficulty": "medium",
+              "title": "The lamp is _____ the table.",
+              "task": "Wybierz przyimek: lampa na stole",
+              "a": "on",
+              "opts": [
+                "on",
+                "behind",
+                "in",
+                "in front of"
+              ],
+              "hint": "Podpowiedź: na = on.",
+              "ex": "The lamp is on the table."
+            },
+            {
+              "id": "place-q-3",
+              "type": "choice",
+              "difficulty": "medium",
+              "title": "The books are _____ the box.",
+              "task": "Wybierz przyimek: książki w pudełku",
+              "a": "in",
+              "opts": [
+                "in",
+                "behind",
+                "in front of",
+                "next to"
+              ],
+              "hint": "Podpowiedź: w = in.",
+              "ex": "The books are in the box."
+            },
+            {
+              "id": "place-q-4",
+              "type": "choice",
+              "difficulty": "medium",
+              "title": "The chair is _____ the bed.",
+              "task": "Wybierz przyimek: krzesło obok łóżka",
+              "a": "next to",
+              "opts": [
+                "next to",
+                "behind",
+                "in",
+                "in front of"
+              ],
+              "hint": "Podpowiedź: obok = next to.",
+              "ex": "The chair is next to the bed."
+            },
+            {
+              "id": "place-q-5",
+              "type": "choice",
+              "difficulty": "medium",
+              "title": "The plant is _____ the sofa.",
+              "task": "Wybierz przyimek: roślina za sofą",
+              "a": "behind",
+              "opts": [
+                "behind",
+                "in",
+                "in front of",
+                "next to"
+              ],
+              "hint": "Podpowiedź: za = behind.",
+              "ex": "The plant is behind the sofa."
+            },
+            {
+              "id": "place-q-6",
+              "type": "choice",
+              "difficulty": "medium",
+              "title": "The skateboard is _____ the cupboard.",
+              "task": "Wybierz przyimek: deskorolka przed szafką",
+              "a": "in front of",
+              "opts": [
+                "in front of",
+                "behind",
+                "in",
+                "next to"
+              ],
+              "hint": "Podpowiedź: przed = in front of.",
+              "ex": "The skateboard is in front of the cupboard."
+            }
+          ]
         }
       ],
       "reviewSets": [
@@ -1305,6 +2024,123 @@
             "build-14",
             "build-15",
             "build-16"
+          ]
+        },
+        {
+          "id": "possessions-one-review",
+          "title": "Powtórka: Moje rzeczy 1",
+          "wordIds": [
+            "possessions-one-1",
+            "possessions-one-2",
+            "possessions-one-3",
+            "possessions-one-4",
+            "possessions-one-5",
+            "possessions-one-6"
+          ],
+          "questionIds": []
+        },
+        {
+          "id": "household-review",
+          "title": "Powtórka: Przedmioty w domu",
+          "wordIds": [
+            "household-1",
+            "household-2",
+            "household-3",
+            "household-4",
+            "household-5",
+            "household-6",
+            "household-7",
+            "household-8",
+            "household-9",
+            "household-10",
+            "household-11",
+            "household-12",
+            "household-13",
+            "household-14"
+          ],
+          "questionIds": []
+        },
+        {
+          "id": "place-review",
+          "title": "Powtórka: Przyimki miejsca",
+          "wordIds": [
+            "place-1",
+            "place-2",
+            "place-3",
+            "place-4",
+            "place-5",
+            "place-6"
+          ],
+          "questionIds": []
+        },
+        {
+          "id": "real-english-review",
+          "title": "Powtórka: Przydatne zwroty",
+          "wordIds": [
+            "real-english-1",
+            "real-english-2",
+            "real-english-3",
+            "real-english-4"
+          ],
+          "questionIds": []
+        },
+        {
+          "id": "prices-review",
+          "title": "Powtórka: Pytanie o cenę i zakupy",
+          "wordIds": [
+            "prices-1",
+            "prices-2",
+            "prices-3",
+            "prices-4",
+            "prices-5",
+            "prices-6",
+            "prices-7",
+            "prices-8",
+            "prices-9"
+          ],
+          "questionIds": []
+        },
+        {
+          "id": "demonstratives-review",
+          "title": "Powtórka: this, that, these, those",
+          "wordIds": [],
+          "questionIds": [
+            "demo-1",
+            "demo-2",
+            "demo-3",
+            "demo-4",
+            "demo-5",
+            "demo-6",
+            "demo-7",
+            "demo-8",
+            "demo-9",
+            "demo-10",
+            "demo-11",
+            "demo-12",
+            "demo-13",
+            "demo-14",
+            "demo-15",
+            "demo-16"
+          ]
+        },
+        {
+          "id": "place-grammar-review",
+          "title": "Powtórka: zdania z przyimkami",
+          "wordIds": [
+            "place-1",
+            "place-2",
+            "place-3",
+            "place-4",
+            "place-5",
+            "place-6"
+          ],
+          "questionIds": [
+            "place-q-1",
+            "place-q-2",
+            "place-q-3",
+            "place-q-4",
+            "place-q-5",
+            "place-q-6"
           ]
         }
       ]
